@@ -1,6 +1,6 @@
 # https://github.com/Alice-alfha/template_set/blob/main/union.py
 # AI製()
-class UnionFind:
+class DSU:
     def __init__(self, n: int):
         self.parent = [-1] * (n+1)
         self.groups = n
