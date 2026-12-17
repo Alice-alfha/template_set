@@ -137,3 +137,22 @@ class LCA:
 
     def dist(self, tree_s, tree_g):
         return self.dis[tree_s] + self.dis[tree_g] - self.dis[self.lca(tree_s, tree_g)] * 2
+
+
+# z-alogrithm
+# 部分文字列との最長共通接頭辞の長さを求める
+def z_algorithm(s):
+    z = [0] * len(s)
+    z[0] = len(s)
+
+    l = r = 0
+    for i in range(1, len(s)):
+        if z[i-l] < r-i:
+            z[i] = z[i-l]
+        else:
+            r = max(r, i)
+            while r < len(s) and s[r] == s[r-i]:
+                r += 1
+            z[i] = r-i
+            l = i
+    return z
