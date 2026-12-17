@@ -1,3 +1,5 @@
+# https://github.com/Alice-alfha/template_set/blob/main/segTree.py
+
 # AI製セグメントツリー
 
 # Segment Tree
