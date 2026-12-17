@@ -144,6 +144,7 @@ class LCA:
 
 # z-alogrithm
 # 部分文字列との最長共通接頭辞の長さを求める
+# https://qiita.com/t_fuki/items/e682238dda6ad832ce05から引用
 def z_algorithm(s):
     z = [0] * len(s)
     z[0] = len(s)
