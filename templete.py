@@ -1,3 +1,6 @@
+# https://github.com/Alice-alfha/template_set/blob/main/templete.py
+
+
 # エラトステネスの篩（戻り値: 素数の昇順list）
 # 10^7で 80msくらい
 def eratosthenes(maxN: int):
