@@ -1,7 +1,5 @@
 # https://github.com/Alice-alfha/template_set/blob/main/segTree.py
-
 # AI製セグメントツリー
-
 # Segment Tree
 # 0-indexed
 # max_right: f(op(l, l+1, ..., r))=Trueとなる最大のrを返す
@@ -107,6 +105,7 @@ class SegTree:
                 return 0
 
 
+# https://github.com/Alice-alfha/template_set/blob/main/segTree.py
 # Lazy Segment Tree
 # 0-indexed
 # op: segTree_function, e: segTree_e, mapping: f(lazy, seg)
