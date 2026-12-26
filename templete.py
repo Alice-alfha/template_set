@@ -1,6 +1,4 @@
 # https://github.com/Alice-alfha/template_set/blob/main/templete.py
-
-
 # エラトステネスの篩（戻り値: 素数の昇順list）
 # 10^7で 80msくらい
 def eratosthenes(maxN: int):
@@ -17,6 +15,7 @@ def eratosthenes(maxN: int):
     return [x for x in range(maxN+1) if sieve[x]]
 
 
+# https://github.com/Alice-alfha/template_set/blob/main/templete.py
 # 線形篩 (戻り値: 最小素因数のlist)
 # 10^7で 70msくらい
 def linear_sieve(maxN: int):
@@ -38,6 +37,7 @@ def linear_sieve(maxN: int):
     return spf
 
 
+# https://github.com/Alice-alfha/template_set/blob/main/templete.py
 # BIT
 # add: bit[p]にxを加算する
 # sum: l <= x < rの和
@@ -65,6 +65,7 @@ class Fenwick_Tree:
         return s
 
 
+# https://github.com/Alice-alfha/template_set/blob/main/templete.py
 # LCA求めるやつ
 # lca: 2頂点のLCA
 # dist 2頂点間の距離
