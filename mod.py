@@ -1,6 +1,4 @@
 # https://linus-mk.hatenablog.com/entry/2020/02/23/225258の記事参考（というかほぼそのまま）
-
-
 # mod対応組合せ関数 (計算量: O(r))
 def mod_comb(n, r, mod=998244353):
     if n < r or r < 0:
