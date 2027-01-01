@@ -161,3 +161,24 @@ def z_algorithm(s):
             z[i] = r-i
             l = i
     return z
+
+# Trie Tree
+# 文字列検索とか挿入とか(削除はまだ)
+# https://github.com/Alice-alfha/template_set/blob/main/templete.py
+class Trie:
+	def __init__(self):
+		self.root = [{}, False]
+	def insert(self, s):
+		cur = self.root
+		for c in s:
+			cur = cur[0].setdefault(c, [{}, False])
+		cur[1] = True
+	def find(self, s):
+		cur = self.root
+		for c in s:
+			if c not in cur[0]:
+				return None
+			cur = cur[0][c]
+
+		return cur[1]
+
